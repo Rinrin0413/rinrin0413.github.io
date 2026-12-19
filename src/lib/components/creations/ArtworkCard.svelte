@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ArtworkMetadata } from '$lib/btpc/scripts/types';
-	import { add9h } from '$lib/btpc/scripts/utils';
+	import type { ArtworkMetadata } from '#lib/btpc/scripts/types.ts';
+	import { add9h } from '#lib/btpc/scripts/utils.ts';
 	import { date as dateI18n } from 'svelte-i18n';
 
 	interface Props {

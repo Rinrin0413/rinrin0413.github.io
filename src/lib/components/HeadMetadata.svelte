@@ -3,7 +3,7 @@
 		SITE_URL,
 		LOGO_180PX_OXIPNG_REL_PATH,
 		PAGE_FULL_TITLE_PART
-	} from '$lib/scripts/variables';
+	} from '#lib/scripts/variables.ts';
 	import { page } from '$app/state';
 
 	interface Props {

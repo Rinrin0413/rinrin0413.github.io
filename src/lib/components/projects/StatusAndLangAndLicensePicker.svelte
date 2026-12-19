@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { ItemWithCount } from '$lib/btpc/scripts/types';
+	import type { ItemWithCount } from '#lib/btpc/scripts/types.ts';
 	import { _ } from 'svelte-i18n';
-	import { updateParamOnElmValueChange } from '$lib/btpc/scripts/utils';
-	import { PROJECT_STATUSES, getStatusEmoji } from '$lib/btpc/scripts/projects/util';
+	import { updateParamOnElmValueChange } from '#lib/btpc/scripts/utils.ts';
+	import { PROJECT_STATUSES, getStatusEmoji } from '#lib/btpc/scripts/projects/util.ts';
 
 	interface Props {
 		allStatuses: ItemWithCount[];

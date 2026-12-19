@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ItemWithCount } from '$lib/btpc/scripts/types';
-	import { updateParamOnElmValueChange } from '$lib/btpc/scripts/utils';
+	import type { ItemWithCount } from '#lib/btpc/scripts/types.ts';
+	import { updateParamOnElmValueChange } from '#lib/btpc/scripts/utils.ts';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {

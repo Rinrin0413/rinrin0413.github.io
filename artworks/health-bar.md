@@ -10,8 +10,8 @@ thumbnailImg: health-bar_clipped_upscaled.webp
 ---
 
 <script>
-    import TextureAtlasPlayer from '$lib/components/creations/artworks/TextureAtlasPlayer.svelte';
-    import PixelArtOriginalSize from '$lib/components/creations/artworks/PixelArtOriginalSize.svelte';
+    import TextureAtlasPlayer from '#lib/components/creations/artworks/TextureAtlasPlayer.svelte';
+    import PixelArtOriginalSize from '#lib/components/creations/artworks/PixelArtOriginalSize.svelte';
 </script>
 
 <TextureAtlasPlayer filename="health-bar" frameWidth={49} frameHeight={13} frameCount={17} animSpeed={200} />

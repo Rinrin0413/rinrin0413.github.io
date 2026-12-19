@@ -3,12 +3,12 @@
 </script>
 
 <script lang="ts">
-	import CcLicense from '$lib/btpc/components/CcLicense.svelte';
+	import CcLicense from '#lib/btpc/components/CcLicense.svelte';
 
-	import type { ProjectMetadata } from '$lib/btpc/scripts/types';
-	import { omitDateByStatus, fmtToFullDate } from '$lib/btpc/scripts/projects/util';
+	import type { ProjectMetadata } from '#lib/btpc/scripts/types.ts';
+	import { omitDateByStatus, fmtToFullDate } from '#lib/btpc/scripts/projects/util.ts';
 	import { _ } from 'svelte-i18n';
-	import { CC_LICENSES } from '$lib/btpc/components/CcLicense.svelte';
+	import { CC_LICENSES } from '#lib/btpc/components/CcLicense.svelte';
 
 	interface Props {
 		metadata: ProjectMetadata;

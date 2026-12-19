@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { _, locale } from 'svelte-i18n';
-	import { isDrawerMenuOpened } from '$lib/scripts/stores';
-	import { COPYRIGHT } from '$lib/scripts/variables';
+	import { isDrawerMenuOpened } from '#lib/scripts/stores.ts';
+	import { COPYRIGHT } from '#lib/scripts/variables.ts';
 	import FadeInAnim from './FadeInAnim.svelte';
-	import { BG_IMG_URL } from '$lib/scripts/data/bg-img-url';
+	import { BG_IMG_URL } from '#lib/scripts/data/bg-img-url.ts';
 
 	let wallpaperPath: string | undefined = $state();
 	const hasBgImgUrl = BG_IMG_URL !== null;

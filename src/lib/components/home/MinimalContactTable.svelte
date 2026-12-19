@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { CONTACT_EMAIL_ADDRESS } from '$lib/scripts/variables';
+	import { CONTACT_EMAIL_ADDRESS } from '#lib/scripts/variables.ts';
 
 	const SOCIALS: {
 		service: string;

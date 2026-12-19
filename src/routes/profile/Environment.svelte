@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Title2 from '$lib/components/Title2.svelte';
-	import FadeInAnim from '$lib/components/FadeInAnim.svelte';
+	import Title2 from '#lib/components/Title2.svelte';
+	import FadeInAnim from '#lib/components/FadeInAnim.svelte';
 
 	import { _ } from 'svelte-i18n';
 

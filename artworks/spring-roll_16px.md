@@ -10,7 +10,7 @@ thumbnailImg: spring-roll_16px_upscaled.webp
 ---
 
 <script>
-	import PixelArtOriginalSize from '$lib/components/creations/artworks/PixelArtOriginalSize.svelte';
+	import PixelArtOriginalSize from '#lib/components/creations/artworks/PixelArtOriginalSize.svelte';
 </script>
 
 <PixelArtOriginalSize filename="spring-roll_16px" subjectName="春巻き" />

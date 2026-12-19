@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ToolMetadata } from '$lib/btpc/scripts/types';
+	import type { ToolMetadata } from '#lib/btpc/scripts/types.ts';
 
 	interface Props {
 		meta: ToolMetadata;

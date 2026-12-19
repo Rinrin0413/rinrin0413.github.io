@@ -4,8 +4,8 @@ import {
 	fetchTools,
 	fetchProjects,
 	fetchArtworks
-} from '$lib/btpc/scripts/fetchers';
-import { SITE_URL } from '$lib/scripts/variables';
+} from '#lib/btpc/scripts/fetchers.ts';
+import { SITE_URL } from '#lib/scripts/variables.ts';
 
 export const prerender = true;
 

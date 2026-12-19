@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Title2 from '$lib/components/Title2.svelte';
+	import Title2 from '#lib/components/Title2.svelte';
 	import Tag from './Tag.svelte';
 
-	import type { ItemWithCount } from '$lib/btpc/scripts/types';
+	import type { ItemWithCount } from '#lib/btpc/scripts/types.ts';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {

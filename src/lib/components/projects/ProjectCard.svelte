@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ProjectMetadata } from '$lib/btpc/scripts/types';
-	import { omitDateByStatus, getStatusEmoji } from '$lib/btpc/scripts/projects/util';
+	import type { ProjectMetadata } from '#lib/btpc/scripts/types.ts';
+	import { omitDateByStatus, getStatusEmoji } from '#lib/btpc/scripts/projects/util.ts';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {

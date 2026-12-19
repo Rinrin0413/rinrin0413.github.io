@@ -1,6 +1,5 @@
-import { fetchToolTags } from '$lib/btpc/scripts/fetchers';
-import { json } from '@sveltejs/kit';
+import { fetchToolTags } from '#lib/btpc/scripts/fetchers.ts';
 
 export const prerender = true;
 
-export const GET = async () => json(await fetchToolTags());
+export const GET = async () => Response.json(await fetchToolTags());

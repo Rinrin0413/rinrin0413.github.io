@@ -1,6 +1,5 @@
-import { fetchProjectStatuses } from '$lib/btpc/scripts/fetchers';
-import { json } from '@sveltejs/kit';
+import { fetchProjectStatuses } from '#lib/btpc/scripts/fetchers.ts';
 
 export const prerender = true;
 
-export const GET = async () => json(await fetchProjectStatuses());
+export const GET = async () => Response.json(await fetchProjectStatuses());

@@ -7,12 +7,12 @@
 </script>
 
 <script lang="ts">
-	import ToolHead from '$lib/components/tools/ToolHead.svelte';
-	import CopyButton from '$lib/components/CopyButton.svelte';
+	import ToolHead from '#lib/components/tools/ToolHead.svelte';
+	import CopyButton from '#lib/components/CopyButton.svelte';
 	import { Line } from 'svelte-chartjs';
-	import Hr from '$lib/components/Hr.svelte';
-	import Title2 from '$lib/components/Title2.svelte';
-	import ToolFooter from '$lib/components/tools/ToolFoot.svelte';
+	import Hr from '#lib/components/Hr.svelte';
+	import Title2 from '#lib/components/Title2.svelte';
+	import ToolFooter from '#lib/components/tools/ToolFoot.svelte';
 
 	import type { ChartOptions, ChartData, Point } from 'chart.js';
 	import { Chart, registerables } from 'chart.js';

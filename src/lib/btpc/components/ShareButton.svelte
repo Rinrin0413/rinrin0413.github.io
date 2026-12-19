@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { SITE_URL, SITE_NAME } from '$lib/scripts/variables';
+	import { SITE_URL, SITE_NAME } from '#lib/scripts/variables.ts';
 	import { page } from '$app/state';
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import toast from 'svelte-french-toast';
-	import { TOAST_OPTIONS } from '$lib/scripts/variables';
+	import { TOAST_OPTIONS } from '#lib/scripts/variables.ts';
 	import { _ } from 'svelte-i18n';
 	import { fly } from 'svelte/transition';
-	import { faviconUrl } from '$lib/scripts/utils';
+	import { faviconUrl } from '#lib/scripts/utils.ts';
 
 	interface Props {
 		href?: string | null;

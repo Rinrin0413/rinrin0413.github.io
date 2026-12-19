@@ -4,8 +4,8 @@
 	import LangButton from './LangButton.svelte';
 
 	import { onMount } from 'svelte';
-	import { browser } from '$app/environment';
-	import { isDrawerMenuOpened } from '$lib/scripts/stores';
+	import { browser } from '$app/env';
+	import { isDrawerMenuOpened } from '#lib/scripts/stores.ts';
 	import { page } from '$app/state';
 	import { _ } from 'svelte-i18n';
 
