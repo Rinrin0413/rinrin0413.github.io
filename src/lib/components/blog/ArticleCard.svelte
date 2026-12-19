@@ -24,8 +24,8 @@
 	const hasThumbnailImg = $derived(thumbnailImgFmt !== null);
 </script>
 
-<a href="/blog/articles/{slug}" class:force-mobile-view={mini}
-	><article>
+<a href="/blog/articles/{slug}" class:force-mobile-view={mini}>
+	<article>
 		<div class="thumbnail">
 			<img
 				src="/images/{hasThumbnailImg
@@ -53,8 +53,8 @@
 				</ul>
 			{/if}
 		</div>
-	</article></a
->
+	</article>
+</a>
 
 <style lang="scss">
 	@use '$lib/btpc/stylesheets/card';

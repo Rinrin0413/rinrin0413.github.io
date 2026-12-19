@@ -98,9 +98,9 @@
 		<h1 style={parallax(-0.19)}>{metadata.title}</h1>
 	</div>
 	<div in:scale|global={introAnim(3)}>
-		<time datetime={datePlus9h.toISOString()} class="sub-title" style={parallax(-0.12)}
-			>{$dateI18n(date, { format: 'full' })}</time
-		>
+		<time datetime={datePlus9h.toISOString()} class="sub-title" style={parallax(-0.12)}>
+			{$dateI18n(date, { format: 'full' })}
+		</time>
 	</div>
 	<div in:scale|global={introAnim(4)}>
 		<!--

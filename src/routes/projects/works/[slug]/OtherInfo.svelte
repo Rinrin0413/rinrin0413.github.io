@@ -39,58 +39,65 @@
 			</tr>
 			<tr>
 				<td>{$_('w.tags')}</td>
-				<td
-					>{#each metadata.tags as tag (tag)}<a href="/projects?t={tag}" class="tag link">{tag}</a
-						>{/each}</td
-				>
+				<td>
+					{#each metadata.tags as tag (tag)}<a href="/projects?t={tag}" class="tag link">
+							{tag}
+						</a>{/each}
+				</td>
 			</tr>
 			<tr>
 				<td>{$_('projects.writtenIn')}</td>
-				<td
-					>{#each metadata.langs as lang, i (lang)}{#if 0 < i},{/if}<a
+				<td>
+					{#each metadata.langs as lang, i (lang)}{#if 0 < i},{/if}<a
 							href="/projects?langs={lang}"
-							class="lang link">{lang}</a
-						>{/each}</td
-				>
+							class="lang link"
+						>
+							{lang}
+						</a>{/each}
+				</td>
 			</tr>
 			{#if metadata.repo !== null}
 				<tr>
 					<td>{$_('w.repo')}</td>
-					<td
-						><a href={metadata.repo} target="_blank" rel="noopener noreferrer" class="link"
-							>{removeUrlScheme(metadata.repo)}</a
-						></td
-					>
+					<td>
+						<a href={metadata.repo} target="_blank" rel="noopener noreferrer" class="link">
+							{removeUrlScheme(metadata.repo)}
+						</a>
+					</td>
 				</tr>
 			{/if}
 			{#if metadata.website !== null}
 				<tr>
 					<td>{$_('w.website')}</td>
-					<td
-						><a href={metadata.website} target="_blank" rel="noopener noreferrer" class="link"
-							>{removeUrlScheme(metadata.website)}</a
-						></td
-					>
+					<td>
+						<a href={metadata.website} target="_blank" rel="noopener noreferrer" class="link">
+							{removeUrlScheme(metadata.website)}
+						</a>
+					</td>
 				</tr>{/if}
 			{#if metadata.license !== null}
 				<tr>
 					<td>{$_('w.license')}</td>
-					<td
-						><span>
+					<td>
+						<span>
 							{#if metadata.license === 'MIT'}
 								<a
 									href="https://opensource.org/license/mit"
 									target="_blank"
 									rel="license noopener noreferrer"
-									class="no-after-icn">MIT License</a
+									class="no-after-icn"
 								>
+									MIT License
+								</a>
 							{:else if metadata.license === 'GPL-3.0'}
 								<a
 									href="https://gnu.org/licenses/gpl-3.0"
 									target="_blank"
 									rel="license noopener noreferrer"
-									class="no-after-icn">GPL-3.0</a
+									class="no-after-icn"
 								>
+									GPL-3.0
+								</a>
 							{:else if CC_LICENSES.includes(metadata.license)}
 								<CcLicense license={metadata.license} />
 							{:else if metadata.license === 'BSD-3-Clause'}
@@ -98,13 +105,15 @@
 									href="https://opensource.org/license/bsd-3-clause"
 									target="_blank"
 									rel="license noopener noreferrer"
-									class="no-after-icn">BSD-3-Clause</a
+									class="no-after-icn"
 								>
+									BSD-3-Clause
+								</a>
 							{:else}
 								{metadata.license}
 							{/if}
-						</span></td
-					>
+						</span>
+					</td>
 				</tr>
 			{/if}
 		</tbody>

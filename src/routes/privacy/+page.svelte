@@ -22,42 +22,47 @@
 			{$_(`privacy.analytics.0`)}<a
 				href="https://cloudflare.com/web-analytics"
 				target="_blank"
-				rel="noopener noreferrer">Cloudflare Web Analytics</a
-			>{$_(`privacy.analytics.1`)}
+				rel="noopener noreferrer"
+			>
+				Cloudflare Web Analytics
+			</a>{$_(`privacy.analytics.1`)}
 		</p>
 		<p>
 			{$_(`privacy.analytics.2`)}
 			<a href="https://noteflight.com" target="_blank" rel="noopener noreferrer">Noteflight</a>{$_(
 				`privacy.analytics.3`
-			)}<a href="https://noteflight.com/company/about" target="_blank" rel="noopener noreferrer"
-				>Noteflight LLC.</a
-			>{$_(`privacy.analytics.4`)}
+			)}<a href="https://noteflight.com/company/about" target="_blank" rel="noopener noreferrer">
+				Noteflight LLC.
+			</a>{$_(`privacy.analytics.4`)}
 			<a href="https://soundcloud.com" target="_blank" rel="noopener noreferrer">SoundCloud</a>{$_(
 				`privacy.analytics.5`
-			)}<a href="https://soundcloud.com/imprint" target="_blank" rel="noopener noreferrer"
-				>SoundCloud Global Limited & Co. KG</a
-			>{$_(`privacy.analytics.6`)}<a href="https://noteflight.com/legal/privacy">Privacy Policy</a
-			>{$_(`privacy.analytics.7`)}<a
+			)}<a href="https://soundcloud.com/imprint" target="_blank" rel="noopener noreferrer">
+				SoundCloud Global Limited & Co. KG
+			</a>{$_(`privacy.analytics.6`)}<a href="https://noteflight.com/legal/privacy">
+				Privacy Policy
+			</a>{$_(`privacy.analytics.7`)}<a
 				href="https://soundcloud.com/pages/privacy"
 				target="_blank"
-				rel="noopener noreferrer">Privacy Policy</a
-			>{$_(`privacy.analytics.8`)}
+				rel="noopener noreferrer"
+			>
+				Privacy Policy
+			</a>{$_(`privacy.analytics.8`)}
 		</p>
 	</div>
 
 	<p class="timeline">
-		<time datetime={establishedData.toISOString()}
-			>{$_('w.establishedOn', {
+		<time datetime={establishedData.toISOString()}>
+			{$_('w.establishedOn', {
 				values: { date: $dateI18n(establishedData, { format: 'long' }) }
-			})}</time
-		>
+			})}
+		</time>
 
 		{#each revisedDates as date (date.getTime())}
 			<br />
 
-			<time datetime={date.toISOString()}
-				>{$_('w.revisedOn', { values: { date: $dateI18n(date, { format: 'long' }) } })}</time
-			>
+			<time datetime={date.toISOString()}>
+				{$_('w.revisedOn', { values: { date: $dateI18n(date, { format: 'long' }) } })}
+			</time>
 		{/each}
 	</p>
 </section>

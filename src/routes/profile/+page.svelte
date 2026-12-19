@@ -75,12 +75,12 @@
 	</FadeInAnim>
 	<FadeInAnim type="scale-up-origin-top">
 		<p>
-			<a href="https://wakatime.com/@Rinrin"
-				><img
+			<a href="https://wakatime.com/@Rinrin">
+				<img
 					src="https://wakatime.com/badge/user/88c05ffc-234e-402c-9f4e-d3b542e7309f.svg"
 					alt="Total time coded since Mar 17 2023"
-				/></a
-			>
+				/>
+			</a>
 		</p>
 	</FadeInAnim>
 </section>

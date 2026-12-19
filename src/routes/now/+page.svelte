@@ -18,8 +18,10 @@
 		{$_('now.desc.0')}<a
 			href="https://nownownow.com/about"
 			target="_blank"
-			rel="noopener noreferrer">/now</a
-		>{$_('now.desc.1')}
+			rel="noopener noreferrer"
+		>
+			/now
+		</a>{$_('now.desc.1')}
 	</p>
 	{#if data.now !== null}
 		<p>
@@ -47,8 +49,10 @@
 				{$_('now.unavailable')}<br /><a
 					href={GIST_URL_FOR_NOW_PAGE}
 					target="_blank"
-					rel="noopener noreferrer">{GIST_URL_FOR_NOW_PAGE}</a
+					rel="noopener noreferrer"
 				>
+					{GIST_URL_FOR_NOW_PAGE}
+				</a>
 			</p>
 		{/if}
 		<Hr />

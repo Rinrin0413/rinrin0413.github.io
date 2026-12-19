@@ -117,12 +117,14 @@
 			<li><CopyButton text={result.bmi} />BMI: <span>{result.bmi ?? EMPTY}</span>kg/m²</li>
 			<li><CopyButton text={result.formula} /><span>{result.formula ?? EMPTY}</span></li>
 			<li>
-				<CopyButton text={result.bmiCategoryJasso} /><a href="http://jasso.or.jp">JASSO</a
-				>&nbsp;肥満度分類: <span>{result.bmiCategoryJasso ?? EMPTY}</span>
+				<CopyButton text={result.bmiCategoryJasso} /><a href="http://jasso.or.jp">
+					JASSO
+				</a>&nbsp;肥満度分類: <span>{result.bmiCategoryJasso ?? EMPTY}</span>
 			</li>
 			<li>
-				<CopyButton text={result.bmiCategoryWho} /><a href="https://who.int">WHO</a
-				>&nbsp;BMIカテゴリ: <span>{result.bmiCategoryWho ?? EMPTY}</span>
+				<CopyButton text={result.bmiCategoryWho} /><a href="https://who.int">
+					WHO
+				</a>&nbsp;BMIカテゴリ: <span>{result.bmiCategoryWho ?? EMPTY}</span>
 			</li>
 			<li>
 				<CopyButton text={result.stdWeight} />標準体重: <span>{result.stdWeight ?? EMPTY}</span>kg

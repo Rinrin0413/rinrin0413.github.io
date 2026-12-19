@@ -18,9 +18,9 @@
 			</p>
 			<p>
 				{$_('activities.programming.graphics.langsToUse')}<br />
-				<a href="https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl"
-					>HLSL</a
-				>({$_('activities.programming.graphics.mayNotUse')}),
+				<a href="https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl">
+					HLSL
+				</a>({$_('activities.programming.graphics.mayNotUse')}),
 				<a href="https://opengl.org">GLSL</a>,
 				<a href="https://w3.org/TR/WGSL">WGSL</a>
 			</p>
@@ -70,8 +70,9 @@
 			<br />
 			<h2>Composing</h2>
 			<p>
-				{$_('activities.music.compose.0')}<a href="https://musescore.org">MuseScore Studio 3, 4</a
-				>{$_('activities.music.compose.1')}
+				{$_('activities.music.compose.0')}<a href="https://musescore.org">
+					MuseScore Studio 3, 4
+				</a>{$_('activities.music.compose.1')}
 			</p>
 			<br />
 			<h2>Singing</h2>
@@ -88,18 +89,22 @@
 			<h2>{$_('activities.ai.llm.title')}</h2>
 			<p>
 				{$_('activities.ai.llm.desc')}<br />
-				{$_('activities.ai.llm.local.0')}<a href="/blog/articles/20260701"
-					>{$_('activities.ai.llm.local.1')}</a
-				>{$_('activities.ai.llm.local.2')}
+				{$_('activities.ai.llm.local.0')}<a href="/blog/articles/20260701">
+					{$_('activities.ai.llm.local.1')}
+				</a>{$_('activities.ai.llm.local.2')}
 			</p>
 			<br />
 			<h2>{$_('activities.ai.imageGen.title')}</h2>
 			<p>
 				{$_('activities.ai.imageGen.body.0')}<a
-					href="https://blogs.nvidia.co.jp/blog/studio-canvas-app">NVIDIA Canvas</a
-				>{$_('activities.ai.imageGen.body.1')}<a
-					href="https://github.com/automatic1111/stable-diffusion-webui">A1111</a
-				>{$_('activities.ai.imageGen.body.2')}
+					href="https://blogs.nvidia.co.jp/blog/studio-canvas-app"
+				>
+					NVIDIA Canvas
+				</a>{$_('activities.ai.imageGen.body.1')}<a
+					href="https://github.com/automatic1111/stable-diffusion-webui"
+				>
+					A1111
+				</a>{$_('activities.ai.imageGen.body.2')}
 			</p>
 			<br />
 			<h2>{$_('activities.ai.other.title')}</h2>

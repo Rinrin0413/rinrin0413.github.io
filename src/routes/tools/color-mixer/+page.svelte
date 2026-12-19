@@ -277,8 +277,10 @@
 							.toString(16)
 							.padStart(6, '0')}`
 					])}
-				aria-label="色を追加">+</button
+				aria-label="色を追加"
 			>
+				+
+			</button>
 		</div>
 	</div>
 	<div class="result" class:invalid={colorCode === 'INVALID'}>

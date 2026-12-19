@@ -55,10 +55,10 @@
 <div class="content" class:thumbnail-exists={hasThumbnailImg}>
 	<div><h1>{metadata.title}</h1></div>
 	<div>
-		<span class="sub-title"
-			>{$_('projects.status')}: {getStatusEmoji(metadata.status) +
-				$_('projects.statuses.' + metadata.status)}</span
-		>
+		<span class="sub-title">
+			{$_('projects.status')}: {getStatusEmoji(metadata.status) +
+				$_('projects.statuses.' + metadata.status)}
+		</span>
 	</div>
 	<OtherInfo {metadata} />
 	<ChildPageComponentRenderer component={data.component} />

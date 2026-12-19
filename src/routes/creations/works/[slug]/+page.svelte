@@ -66,9 +66,9 @@
 	<div><h1>{metadata.title}</h1></div>
 	<div>
 		{#if date !== null && datePlus9h !== null}
-			<time datetime={datePlus9h.toISOString()} class="sub-title"
-				>{$dateI18n(date, { format: 'full' })}</time
-			>
+			<time datetime={datePlus9h.toISOString()} class="sub-title">
+				{$dateI18n(date, { format: 'full' })}
+			</time>
 		{:else}
 			<span class="sub-title">{$_('creations.dateUnknown')}</span>
 		{/if}

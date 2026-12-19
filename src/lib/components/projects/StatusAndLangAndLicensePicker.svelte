@@ -28,25 +28,25 @@
 </script>
 
 <div>
-	<label
-		><span>{$_('projects.status')}</span><select
+	<label>
+		<span>{$_('projects.status')}</span><select
 			bind:value={status}
 			onchange={(e) => updateParamOnElmValueChange(e, 'status')}
 		>
 			<option value="all">{$_('w.all')}</option>
 			{#each PROJECT_STATUSES as s (s)}
-				<option value={s} title={$_('projects.statusDescriptions.' + s)}
-					>{getStatusEmoji(s)}
+				<option value={s} title={$_('projects.statusDescriptions.' + s)}>
+					{getStatusEmoji(s)}
 					{$_('projects.statuses.' + s)} ({(allStatuses.find((st) => st.item === s) ?? { count: 0 })
-						.count})</option
-				>
+						.count})
+				</option>
 			{/each}
-		</select></label
-	>
+		</select>
+	</label>
 </div>
 <div>
-	<label
-		><span>{$_('projects.writtenIn')}</span><select
+	<label>
+		<span>{$_('projects.writtenIn')}</span><select
 			bind:value={lang}
 			onchange={(e) => updateParamOnElmValueChange(e, 'langs')}
 		>
@@ -55,12 +55,12 @@
 				{@const name = l.item}
 				<option value={name}>{name} ({l.count})</option>
 			{/each}
-		</select></label
-	>
+		</select>
+	</label>
 </div>
 <div>
-	<label
-		><span>{$_('w.license')}</span><select
+	<label>
+		<span>{$_('w.license')}</span><select
 			bind:value={license}
 			onchange={(e) => updateParamOnElmValueChange(e, 'license')}
 		>
@@ -69,8 +69,8 @@
 				{@const name = l.item}
 				<option value={name}>{name} ({l.count})</option>
 			{/each}
-		</select></label
-	>
+		</select>
+	</label>
 </div>
 
 <style lang="scss">

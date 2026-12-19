@@ -54,9 +54,9 @@
 >
 	<button onclick={toggle} class="tag-btn">
 		{upperCaseName}({count})
-	</button><a href="{path}{isEnabled ? '' : '?t=' + name}" class="tag-btn"
-		>{upperCaseName}({count})</a
-	>
+	</button><a href="{path}{isEnabled ? '' : '?t=' + name}" class="tag-btn">
+		{upperCaseName}({count})
+	</a>
 </li>
 
 <style lang="scss">

@@ -250,8 +250,9 @@
 				bind:checked={enableMultiRegr}
 				onchange={updateMultiRegrChart}
 				id="dow-toggle"
-			/><label for="dow-toggle" class:with-colon={enableMultiRegr}>覚醒曜日を指定（重回帰）</label
-			>{#if enableMultiRegr}<select
+			/><label for="dow-toggle" class:with-colon={enableMultiRegr}>
+				覚醒曜日を指定（重回帰）
+			</label>{#if enableMultiRegr}<select
 					bind:value={selectedDayOfWeek}
 					onchange={updateMultiRegrChart}
 					aria-label="覚醒曜日"

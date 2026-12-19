@@ -16,8 +16,8 @@
 	});
 </script>
 
-<a href="/creations/works/{meta.id}"
-	><article>
+<a href="/creations/works/{meta.id}">
+	<article>
 		<div class="content">
 			<div class="thumbnail">
 				<img
@@ -45,8 +45,8 @@
 				</ul>
 			</div>
 		</div>
-	</article></a
->
+	</article>
+</a>
 
 <style lang="scss">
 	@use '$lib/stylesheets/creations/artwork_card';

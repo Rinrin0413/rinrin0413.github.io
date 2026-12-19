@@ -86,8 +86,10 @@
 				{href}
 				target={isExternal ? '_blank' : undefined}
 				rel={isExternal ? 'noopener noreferrer' : undefined}
-				class="no-after-icn">{name}</a
+				class="no-after-icn"
 			>
+				{name}
+			</a>
 		</li>
 	{/each}
 </ul>

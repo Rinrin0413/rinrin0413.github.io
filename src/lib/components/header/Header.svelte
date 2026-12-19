@@ -66,8 +66,10 @@
 		href="#main-content"
 		class="skip-btn"
 		onfocus={forceSetTheAtTopFalse}
-		inert={$isDrawerMenuOpened}>{$_('header.skip')}</a
+		inert={$isDrawerMenuOpened}
 	>
+		{$_('header.skip')}
+	</a>
 	<nav class:opened={$isDrawerMenuOpened} class:at-top={isMainVisual}>
 		{#each ITEMS as item (item.id)}
 			<a
@@ -95,8 +97,10 @@
 		onclick={() => {
 			isDrawerMenuOpened.set(false);
 		}}
-		tabindex="-1"><img src="/images/logos/rinrin/logo.svg" alt="" /></a
+		tabindex="-1"
 	>
+		<img src="/images/logos/rinrin/logo.svg" alt="" />
+	</a>
 </header>
 
 <style lang="scss">

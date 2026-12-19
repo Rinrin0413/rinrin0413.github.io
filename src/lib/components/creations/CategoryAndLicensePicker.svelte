@@ -17,8 +17,8 @@
 </script>
 
 <div>
-	<label
-		><span>{$_('w.category')}</span><select
+	<label>
+		<span>{$_('w.category')}</span><select
 			bind:value={category}
 			onchange={(e) => updateParamOnElmValueChange(e, 'c')}
 		>
@@ -27,12 +27,12 @@
 				{@const name = c.item}
 				<option value={name}>{name} ({c.count})</option>
 			{/each}
-		</select></label
-	>
+		</select>
+	</label>
 </div>
 <div>
-	<label
-		><span>{$_('w.license')}</span><select
+	<label>
+		<span>{$_('w.license')}</span><select
 			bind:value={license}
 			onchange={(e) => updateParamOnElmValueChange(e, 'license')}
 		>
@@ -41,8 +41,8 @@
 				{@const name = l.item}
 				<option value={name}>{name} ({l.count})</option>
 			{/each}
-		</select></label
-	>
+		</select>
+	</label>
 </div>
 
 <style lang="scss">
