@@ -79,5 +79,18 @@ export default defineConfig({
 			}
 		}
 	},
-	server: { fs: { allow: ['articles', 'artworks', 'projects'] } }
+	server: { fs: { allow: ['articles', 'artworks', 'projects'] } },
+	environments: {
+		ssr: {
+			// The Cloudflare adapter pre-bundles SSR dependencies during development.
+			optimizeDeps: {
+				// Find the dependencies before the first request.
+				// Otherwise, each newly found dependency reloads the server and the request fails.
+				entries: ['src/**/*.{svelte,ts}'],
+				// A pre-bundled copy would have its own `HttpError` class,
+				// which turns `error(404)` into a 500 response.
+				exclude: ['@sveltejs/kit']
+			}
+		}
+	}
 });
