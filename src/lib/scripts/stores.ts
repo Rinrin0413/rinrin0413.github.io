@@ -1,6 +1,6 @@
 import { writable } from 'svelte/store';
-import { browser } from '$app/environment';
-import { toggleScrollPrevention } from '$lib/scripts/utils';
+import { browser } from '$app/env';
+import { toggleScrollPrevention } from '#lib/scripts/utils.ts';
 
 export const isDrawerMenuOpened = writable(false);
 isDrawerMenuOpened.subscribe((value) => {

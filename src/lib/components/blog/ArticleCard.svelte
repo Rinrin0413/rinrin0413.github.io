@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { ArticleMetadata, ArticleThumbnailImgFmts } from '$lib/btpc/scripts/types';
-	import { idToDate } from '$lib/scripts/utils';
-	import { add9h } from '$lib/btpc/scripts/utils';
+	import type { ArticleMetadata, ArticleThumbnailImgFmts } from '#lib/btpc/scripts/types.ts';
+	import { idToDate } from '#lib/scripts/utils.ts';
+	import { add9h } from '#lib/btpc/scripts/utils.ts';
 	import { date as dateI18n } from 'svelte-i18n';
 
 	interface Props {

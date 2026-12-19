@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Title from '$lib/components/Title.svelte';
+	import Title from '#lib/components/Title.svelte';
 
 	import { page } from '$app/state';
-	import { PAGE_FULL_TITLE_PART } from '$lib/scripts/variables';
+	import { PAGE_FULL_TITLE_PART } from '#lib/scripts/variables.ts';
 	import { _ } from 'svelte-i18n';
 
 	let status = $derived(page.status);

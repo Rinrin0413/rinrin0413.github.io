@@ -10,7 +10,7 @@ thumbnailImg: liver_16px_upscaled.webp
 ---
 
 <script>
-    import PixelArtOriginalSize from '$lib/components/creations/artworks/PixelArtOriginalSize.svelte';
+    import PixelArtOriginalSize from '#lib/components/creations/artworks/PixelArtOriginalSize.svelte';
 </script>
 
 <PixelArtOriginalSize filename="liver_16px" subjectName="肝臓" />

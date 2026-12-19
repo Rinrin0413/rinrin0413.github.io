@@ -733,6 +733,8 @@ Optionally set `GITHUB_TOKEN` in the build environment for authenticated request
 
 Vite automatically injects `@use '$lib/stylesheets/variables' as *;` into Svelte SCSS style blocks. Components can use shared variables and mixins without explicit imports.
 
+`$lib` is a Vite alias for `src/lib/` that is defined in [`vite.config.js`](/vite.config.js) only for Sass. Scripts use the `#lib` subpath import defined in [`package.json`](/package.json) instead, which Sass cannot load because it parses the `#` as a URL fragment.
+
 Standalone SCSS modules must include that `@use` explicitly: Sass module scopes are isolated, and Vite's `additionalData` does not run on modules loaded by Sass. Files inside `variables/` must keep their own dependencies instead of importing the shared index, to avoid circular imports.
 
 The shared entry point is `src/lib/stylesheets/variables/_index.scss`. Add an `@forward` there when introducing a new shared module. Keep these modules limited to variables, functions, and mixins so automatic injection does not duplicate CSS.

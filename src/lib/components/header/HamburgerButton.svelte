@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { isDrawerMenuOpened } from '$lib/scripts/stores';
+	import { isDrawerMenuOpened } from '#lib/scripts/stores.ts';
 
 	let {
 		onfocus

@@ -9,9 +9,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 
-	import ToolHead from '$lib/components/tools/ToolHead.svelte';
-	import CopyButton from '$lib/components/CopyButton.svelte';
-	import ToolFooter from '$lib/components/tools/ToolFoot.svelte';
+	import ToolHead from '#lib/components/tools/ToolHead.svelte';
+	import CopyButton from '#lib/components/CopyButton.svelte';
+	import ToolFooter from '#lib/components/tools/ToolFoot.svelte';
 
 	let creature = $state('小〜中型犬');
 	let creatureAge = $state(5.5);

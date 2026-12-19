@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Hr from '$lib/components/Hr.svelte';
+	import Hr from '#lib/components/Hr.svelte';
 
 	import { onMount } from 'svelte';
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {

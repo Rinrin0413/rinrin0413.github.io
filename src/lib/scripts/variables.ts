@@ -24,7 +24,7 @@ export const LOGO_180PX_OXIPNG_REL_PATH = '/images/logos/rinrin/logo_180px_oxipn
  * Usage:
  *
  * ```ts
- * import { PAGE_FULL_TITLE_PART } from '$lib/scripts/variables';
+ * import { PAGE_FULL_TITLE_PART } from '#lib/scripts/variables.ts';
  * const FULL_TITLE = PAGE_FULL_TITLE_PART + 'Home';
  * ```
  */

@@ -42,7 +42,7 @@
 			`${path}?${0 < tags.length ? 't=' + tags.join(',') : ''}${
 				0 < Array.from(params).length ? '&' : ''
 			}${params.toString()}`,
-			{ noScroll: true }
+			{ reset: false }
 		);
 	}
 </script>

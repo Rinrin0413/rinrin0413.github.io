@@ -10,7 +10,7 @@ thumbnailImg: etude_1i.webp
 ---
 
 <script>
-	import MusicPiece from '$lib/components/creations/artworks/MusicPiece.svelte';
+	import MusicPiece from '#lib/components/creations/artworks/MusicPiece.svelte';
 
 	const metadata = {
 		op: '#1i',

@@ -10,7 +10,7 @@ thumbnailImg: eggplant_16px_upscaled.webp
 ---
 
 <script>
-    import PixelArtOriginalSize from '$lib/components/creations/artworks/PixelArtOriginalSize.svelte';
+    import PixelArtOriginalSize from '#lib/components/creations/artworks/PixelArtOriginalSize.svelte';
 </script>
 
 <PixelArtOriginalSize filename="eggplant_16px" subjectName="ナス" />

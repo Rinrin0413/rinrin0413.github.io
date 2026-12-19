@@ -7,11 +7,11 @@
 </script>
 
 <script lang="ts">
-	import ToolHead from '$lib/components/tools/ToolHead.svelte';
-	import CopyButton from '$lib/components/CopyButton.svelte';
-	import ToolFooter from '$lib/components/tools/ToolFoot.svelte';
+	import ToolHead from '#lib/components/tools/ToolHead.svelte';
+	import CopyButton from '#lib/components/CopyButton.svelte';
+	import ToolFooter from '#lib/components/tools/ToolFoot.svelte';
 
-	import type { ToolMetadata } from '$lib/btpc/scripts/types';
+	import type { ToolMetadata } from '#lib/btpc/scripts/types.ts';
 	import { SvelteDate } from 'svelte/reactivity';
 
 	let startTime = $state('15:30');

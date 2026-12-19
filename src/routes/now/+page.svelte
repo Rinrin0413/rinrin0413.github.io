@@ -1,11 +1,11 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Title from '$lib/components/Title.svelte';
-	import Hr from '$lib/components/Hr.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Title from '#lib/components/Title.svelte';
+	import Hr from '#lib/components/Hr.svelte';
 
 	import { _, date } from 'svelte-i18n';
 	import type { PageData } from './$types';
-	import { GIST_URL_FOR_NOW_PAGE } from '$lib/scripts/variables';
+	import { GIST_URL_FOR_NOW_PAGE } from '#lib/scripts/variables.ts';
 
 	let { data }: { data: PageData } = $props();
 </script>

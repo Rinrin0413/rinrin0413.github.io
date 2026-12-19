@@ -1,14 +1,14 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import FadeInAnim from '$lib/components/FadeInAnim.svelte';
-	import Title from '$lib/components/Title.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import FadeInAnim from '#lib/components/FadeInAnim.svelte';
+	import Title from '#lib/components/Title.svelte';
 	import Details from './Details.svelte';
-	import Hr from '$lib/components/Hr.svelte';
-	import Chronicle from '$lib/components/home/Chronicle.svelte';
+	import Hr from '#lib/components/Hr.svelte';
+	import Chronicle from '#lib/components/home/Chronicle.svelte';
 	import Environment from './Environment.svelte';
 
 	import { _ } from 'svelte-i18n';
-	import { calcAge } from '$lib/scripts/utils';
+	import { calcAge } from '#lib/scripts/utils.ts';
 
 	const L10N_PATH: string = 'profile.intro.';
 	let intro = $derived([

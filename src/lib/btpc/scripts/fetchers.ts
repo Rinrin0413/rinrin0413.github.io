@@ -1,4 +1,4 @@
-import { resolveProjectDate } from '$lib/btpc/scripts/projects/dates';
+import { resolveProjectDate } from '#lib/btpc/scripts/projects/dates.ts';
 import type {
 	ArticleMetadata,
 	ArticleThumbnailImgFmts,
@@ -6,7 +6,7 @@ import type {
 	ArtworkMetadata,
 	ItemWithCount,
 	ProjectMetadata
-} from '$lib/btpc/scripts/types';
+} from '#lib/btpc/scripts/types.ts';
 import { RECOGNIZED_LICENSES as RECOGNIZED_PJT_LICENSES } from '../../../routes/projects/works/[slug]/OtherInfo.svelte';
 
 /** Fetches and sorts articles. */

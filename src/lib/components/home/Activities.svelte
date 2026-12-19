@@ -1,5 +1,5 @@
 <script lang="ts">
-	import FadeInAnim from '$lib/components/FadeInAnim.svelte';
+	import FadeInAnim from '#lib/components/FadeInAnim.svelte';
 	import { _ } from 'svelte-i18n';
 </script>
 

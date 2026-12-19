@@ -1,6 +1,6 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Title from '$lib/components/Title.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Title from '#lib/components/Title.svelte';
 
 	import { _, date as dateI18n } from 'svelte-i18n';
 

@@ -7,9 +7,9 @@
 </script>
 
 <script lang="ts">
-	import ToolHead from '$lib/components/tools/ToolHead.svelte';
-	import CopyButton from '$lib/components/CopyButton.svelte';
-	import ToolFooter from '$lib/components/tools/ToolFoot.svelte';
+	import ToolHead from '#lib/components/tools/ToolHead.svelte';
+	import CopyButton from '#lib/components/CopyButton.svelte';
+	import ToolFooter from '#lib/components/tools/ToolFoot.svelte';
 
 	let weight = $state(39.1);
 	let height = $state(162.3);

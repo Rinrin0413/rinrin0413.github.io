@@ -1,5 +1,5 @@
 import { expoOut, expoIn } from 'svelte/easing';
-import { elasticBackOut } from '$lib/scripts/easing';
+import { elasticBackOut } from '#lib/scripts/easing.ts';
 
 export const CARD_ANIM_PARAMS = {
 	transition: { duration: 300 },

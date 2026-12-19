@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Space from '$lib/components/Space.svelte';
+	import Space from '#lib/components/Space.svelte';
 
 	interface Props {
 		text: string;

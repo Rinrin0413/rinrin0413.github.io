@@ -1,12 +1,51 @@
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
+import adapter from '@sveltejs/adapter-cloudflare';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
+import preprocess from 'svelte-preprocess';
+import { mdsvex } from 'mdsvex';
+import mdsvexConf from './mdsvex.config.js';
 import license from 'rollup-plugin-license';
+import { fileURLToPath } from 'node:url';
 
-const ALLOWED_LICENSES = ['0BSD', 'BSD-3-Clause', 'MIT'];
+const ALLOWED_LICENSES = ['0BSD', 'BSD-2-Clause', 'BSD-3-Clause', 'MIT'];
+
+const CLOUDFLARE_ROUTES_EXCLUDE = [
+	// ▼ Build Artifacts ▼
+	'<build>',
+
+	// ▼ Static Assets ▼
+	// "<files>",
+	'/.well-known/*',
+	'/favicon.ico',
+	'/images/*',
+	'/manifest.json',
+	'/robots.txt',
+	'/scripts/*',
+
+	// ▼ Pre-rendered Pages ▼
+	'<prerendered>'
+];
+
+function onWarn(warning, handler) {
+	const IGNORED_WARNS = ['a11y_no_noninteractive_tabindex'];
+	if (IGNORED_WARNS.includes(warning.code)) return;
+	handler(warning);
+}
 
 export default defineConfig({
 	plugins: [
-		sveltekit(),
+		sveltekit({
+			// Consult https://svelte.dev/docs/kit/integrations#vitePreprocess
+			// for more information about preprocessors
+			preprocess: [mdsvex(mdsvexConf), vitePreprocess(), preprocess({ preserve: ['scss'] })],
+
+			adapter: adapter({ routes: { exclude: CLOUDFLARE_ROUTES_EXCLUDE } }),
+
+			extensions: ['.svelte', ...mdsvexConf.extensions],
+
+			onwarn: onWarn
+		}),
 		license({
 			thirdParty: {
 				allow: {
@@ -22,6 +61,13 @@ export default defineConfig({
 			}
 		})
 	],
+	resolve: {
+		alias: {
+			// Only for Sass. Scripts must use the `#lib` subpath import instead.
+			// Sass cannot load `#lib/...` because it parses the `#` as a URL fragment.
+			$lib: fileURLToPath(new URL('./src/lib', import.meta.url))
+		}
+	},
 	css: {
 		preprocessorOptions: {
 			scss: {

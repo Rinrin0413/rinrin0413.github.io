@@ -1,6 +1,5 @@
-import { fetchArtworkTags } from '$lib/btpc/scripts/fetchers';
-import { json } from '@sveltejs/kit';
+import { fetchArtworkTags } from '#lib/btpc/scripts/fetchers.ts';
 
 export const prerender = true;
 
-export const GET = async () => json(await fetchArtworkTags());
+export const GET = async () => Response.json(await fetchArtworkTags());

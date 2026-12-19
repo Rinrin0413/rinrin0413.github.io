@@ -49,7 +49,7 @@ export function toggleScrollPrevention(prevent: boolean) {
  *
  * ```svelte
  * <script lang="ts">
- *     import { parallaxStyle } from '$lib/scripts/utils';
+ *     import { parallaxStyle } from '#lib/scripts/utils.ts';
  *
  * 	   let scrollY: number;
  *	   $: parallax = parallaxStyle(scrollY);

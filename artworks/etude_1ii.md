@@ -10,8 +10,8 @@ thumbnailImg: etude_1ii.webp
 ---
 
 <script>
-	import MusicPiece from '$lib/components/creations/artworks/MusicPiece.svelte';
-	import MusicScore from '$lib/components/creations/artworks/MusicScore.svelte';
+	import MusicPiece from '#lib/components/creations/artworks/MusicPiece.svelte';
+	import MusicScore from '#lib/components/creations/artworks/MusicScore.svelte';
 
 	const metadata = {
 		op: '#1ii',

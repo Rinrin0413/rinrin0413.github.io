@@ -1,6 +1,6 @@
 import MarkdownIt from 'markdown-it';
 import type { PageServerLoad } from './$types';
-import { GIST_ID_FOR_NOW_PAGE, GIST_API_URL_FOR_NOW_PAGE } from '$lib/scripts/variables';
+import { GIST_ID_FOR_NOW_PAGE, GIST_API_URL_FOR_NOW_PAGE } from '#lib/scripts/variables.ts';
 
 interface Gist {
 	updated_at: string;

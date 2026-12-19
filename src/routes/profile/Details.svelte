@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
-	import { calcAge } from '$lib/scripts/utils';
+	import { calcAge } from '#lib/scripts/utils.ts';
 
 	let details = $derived([
 		{ key: $_('w.name'), value: 'Rinrin.rs' },

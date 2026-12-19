@@ -1,8 +1,8 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Title from '$lib/components/Title.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Title from '#lib/components/Title.svelte';
 
-	import type { ToolMetadata } from '$lib/btpc/scripts/types';
+	import type { ToolMetadata } from '#lib/btpc/scripts/types.ts';
 
 	interface Props {
 		metadata: ToolMetadata;

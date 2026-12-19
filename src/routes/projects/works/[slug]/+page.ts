@@ -1,7 +1,7 @@
-import { resolveProjectDate } from '$lib/btpc/scripts/projects/dates';
+import { resolveProjectDate } from '#lib/btpc/scripts/projects/dates.ts';
 import type { PageLoad } from './$types';
 import type { Component } from 'svelte';
-import type { ProjectMetadata } from '$lib/btpc/scripts/types';
+import type { ProjectMetadata } from '#lib/btpc/scripts/types.ts';
 import { error } from '@sveltejs/kit';
 
 export const load: PageLoad = async ({

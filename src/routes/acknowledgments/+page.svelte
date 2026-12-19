@@ -1,12 +1,12 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Space from '$lib/components/Space.svelte';
-	import Title from '$lib/components/Title.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Space from '#lib/components/Space.svelte';
+	import Title from '#lib/components/Title.svelte';
 
-	import licenses from '$lib/licenses.json';
-	import type { LicenseInfo } from '$lib/scripts/types';
+	import licenses from '#lib/licenses.json';
+	import type { LicenseInfo } from '#lib/scripts/types.ts';
 	import { _ } from 'svelte-i18n';
-	import { OTHER_LICENSES } from '$lib/scripts/data/OTHER_LICENSES';
+	import { OTHER_LICENSES } from '#lib/scripts/data/OTHER_LICENSES.ts';
 
 	const libraries = Object.entries(licenses as Record<string, LicenseInfo>).map(
 		([id, license]) => ({

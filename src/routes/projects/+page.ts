@@ -1,6 +1,6 @@
 import type { PageLoad } from './$types';
-import type { ProjectMetadata, ItemWithCount } from '$lib/btpc/scripts/types';
-import { getTags } from '$lib/btpc/scripts/utils';
+import type { ProjectMetadata, ItemWithCount } from '#lib/btpc/scripts/types.ts';
+import { getTags } from '#lib/btpc/scripts/utils.ts';
 
 export const load: PageLoad = async ({
 	url,
