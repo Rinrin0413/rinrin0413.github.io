@@ -38,7 +38,7 @@ export default defineConfig({
 		sveltekit({
 			// Consult https://svelte.dev/docs/kit/integrations#vitePreprocess
 			// for more information about preprocessors
-			preprocess: [mdsvex(mdsvexConf), vitePreprocess(), preprocess({ preserve: ['scss'] })],
+			preprocess: [mdsvex(mdsvexConf), vitePreprocess(), preprocess({ scss: false })],
 
 			adapter: adapter({ routes: { exclude: CLOUDFLARE_ROUTES_EXCLUDE } }),
 
