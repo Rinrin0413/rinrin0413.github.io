@@ -1,6 +1,6 @@
 <script lang="ts">
 	import toast from 'svelte-french-toast';
-	import { TOAST_OPTIONS } from '$lib/scripts/variables';
+	import { TOAST_OPTIONS } from '#lib/scripts/variables.ts';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {

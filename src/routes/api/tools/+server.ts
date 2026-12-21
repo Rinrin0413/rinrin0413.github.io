@@ -1,8 +1,7 @@
 import type { RequestHandler } from './$types';
-import { fetchTools } from '$lib/btpc/scripts/fetchers';
-import { json } from '@sveltejs/kit';
+import { fetchTools } from '#lib/btpc/scripts/fetchers.ts';
 
 export const GET: RequestHandler = async ({ url }) => {
 	const tags = url.searchParams.get('t')?.split(',') ?? [];
-	return json(await fetchTools(tags));
+	return Response.json(await fetchTools(tags));
 };

@@ -1,11 +1,11 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Title from '$lib/components/Title.svelte';
-	import Space from '$lib/components/Space.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Title from '#lib/components/Title.svelte';
+	import Space from '#lib/components/Space.svelte';
 
 	import { _ } from 'svelte-i18n';
-	import { CONTACT_EMAIL_ADDRESS } from '$lib/scripts/variables';
-	import { SOCIALS } from '$lib/scripts/data/social';
+	import { CONTACT_EMAIL_ADDRESS } from '#lib/scripts/variables.ts';
+	import { SOCIALS } from '#lib/scripts/data/social.ts';
 </script>
 
 <HeadMetadata title="Social" desc="Rinrin.rs のソーシャルアカウント一覧" />

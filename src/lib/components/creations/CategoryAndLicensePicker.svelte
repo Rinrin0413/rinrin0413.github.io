@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ItemWithCount } from '$lib/btpc/scripts/types';
-	import { updateParamOnElmValueChange } from '$lib/btpc/scripts/utils';
+	import type { ItemWithCount } from '#lib/btpc/scripts/types.ts';
+	import { updateParamOnElmValueChange } from '#lib/btpc/scripts/utils.ts';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {
@@ -17,8 +17,8 @@
 </script>
 
 <div>
-	<label
-		><span>{$_('w.category')}</span><select
+	<label>
+		<span>{$_('w.category')}</span><select
 			bind:value={category}
 			onchange={(e) => updateParamOnElmValueChange(e, 'c')}
 		>
@@ -27,12 +27,12 @@
 				{@const name = c.item}
 				<option value={name}>{name} ({c.count})</option>
 			{/each}
-		</select></label
-	>
+		</select>
+	</label>
 </div>
 <div>
-	<label
-		><span>{$_('w.license')}</span><select
+	<label>
+		<span>{$_('w.license')}</span><select
 			bind:value={license}
 			onchange={(e) => updateParamOnElmValueChange(e, 'license')}
 		>
@@ -41,8 +41,8 @@
 				{@const name = l.item}
 				<option value={name}>{name} ({l.count})</option>
 			{/each}
-		</select></label
-	>
+		</select>
+	</label>
 </div>
 
 <style lang="scss">

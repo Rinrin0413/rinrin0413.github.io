@@ -42,7 +42,7 @@
 			`${path}?${0 < tags.length ? 't=' + tags.join(',') : ''}${
 				0 < Array.from(params).length ? '&' : ''
 			}${params.toString()}`,
-			{ noScroll: true }
+			{ reset: false }
 		);
 	}
 </script>
@@ -54,9 +54,9 @@
 >
 	<button onclick={toggle} class="tag-btn">
 		{upperCaseName}({count})
-	</button><a href="{path}{isEnabled ? '' : '?t=' + name}" class="tag-btn"
-		>{upperCaseName}({count})</a
-	>
+	</button><a href="{path}{isEnabled ? '' : '?t=' + name}" class="tag-btn">
+		{upperCaseName}({count})
+	</a>
 </li>
 
 <style lang="scss">

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ToolMetadata } from '$lib/btpc/scripts/types';
+	import type { ToolMetadata } from '#lib/btpc/scripts/types.ts';
 
 	interface Props {
 		meta: ToolMetadata;
@@ -10,8 +10,8 @@
 	const id = $derived(meta.id ?? 'unreachable');
 </script>
 
-<a href="/tools/{id}"
-	><article>
+<a href="/tools/{id}">
+	<article>
 		<div class="meta">
 			<h2>{meta.title}</h2>
 			{#if meta.desc}
@@ -25,8 +25,8 @@
 				</ul>
 			{/if}
 		</div>
-	</article></a
->
+	</article>
+</a>
 
 <style lang="scss">
 	@use '$lib/stylesheets/tools/tool_card';

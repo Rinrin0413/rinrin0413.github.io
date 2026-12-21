@@ -1,21 +1,21 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Space from '$lib/components/Space.svelte';
-	import ShareButton from '$lib/btpc/components/ShareButton.svelte';
-	import FeedButton from '$lib/components/blog/FeedButton.svelte';
-	import ChildPageComponentRenderer from '$lib/btpc/components/ChildPageComponentRenderer.svelte';
-	import TagList from '$lib/btpc/components/tag/TagList.svelte';
-	import BackToIndexButton from '$lib/btpc/components/BackToIndexButton.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Space from '#lib/components/Space.svelte';
+	import ShareButton from '#lib/btpc/components/ShareButton.svelte';
+	import FeedButton from '#lib/components/blog/FeedButton.svelte';
+	import ChildPageComponentRenderer from '#lib/btpc/components/ChildPageComponentRenderer.svelte';
+	import TagList from '#lib/btpc/components/tag/TagList.svelte';
+	import BackToIndexButton from '#lib/btpc/components/BackToIndexButton.svelte';
 	import ScrollToTop from './ScrollToTop.svelte';
 
 	import type { PageData } from './$types';
 	import { page } from '$app/state';
-	import { SITE_URL, PAGE_FULL_TITLE_PART } from '$lib/scripts/variables';
-	import { parallaxStyle, idToDate } from '$lib/scripts/utils';
+	import { SITE_URL, PAGE_FULL_TITLE_PART } from '#lib/scripts/variables.ts';
+	import { parallaxStyle, idToDate } from '#lib/scripts/utils.ts';
 	import { cubicOut } from 'svelte/easing';
 	import { scale } from 'svelte/transition';
 	import { date as dateI18n } from 'svelte-i18n';
-	import { add9h } from '$lib/btpc/scripts/utils';
+	import { add9h } from '#lib/btpc/scripts/utils.ts';
 
 	interface Props {
 		data: PageData;
@@ -98,9 +98,9 @@
 		<h1 style={parallax(-0.19)}>{metadata.title}</h1>
 	</div>
 	<div in:scale|global={introAnim(3)}>
-		<time datetime={datePlus9h.toISOString()} class="sub-title" style={parallax(-0.12)}
-			>{$dateI18n(date, { format: 'full' })}</time
-		>
+		<time datetime={datePlus9h.toISOString()} class="sub-title" style={parallax(-0.12)}>
+			{$dateI18n(date, { format: 'full' })}
+		</time>
 	</div>
 	<div in:scale|global={introAnim(4)}>
 		<!--

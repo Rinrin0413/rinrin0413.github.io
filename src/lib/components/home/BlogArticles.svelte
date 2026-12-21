@@ -1,8 +1,8 @@
 <script lang="ts">
-	import FadeInAnim from '$lib/components/FadeInAnim.svelte';
-	import ArticleCard from '$lib/components/blog/ArticleCard.svelte';
+	import FadeInAnim from '#lib/components/FadeInAnim.svelte';
+	import ArticleCard from '#lib/components/blog/ArticleCard.svelte';
 
-	import type { ArticleMetadata } from '$lib/btpc/scripts/types';
+	import type { ArticleMetadata } from '#lib/btpc/scripts/types.ts';
 
 	interface Props {
 		articles: ArticleMetadata[];

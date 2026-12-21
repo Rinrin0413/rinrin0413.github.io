@@ -1,6 +1,6 @@
 import type { PageLoad } from './$types';
 import type { Component } from 'svelte';
-import type { ArtworkMetadata } from '$lib/btpc/scripts/types';
+import type { ArtworkMetadata } from '#lib/btpc/scripts/types.ts';
 import { error } from '@sveltejs/kit';
 
 export const load: PageLoad = async ({

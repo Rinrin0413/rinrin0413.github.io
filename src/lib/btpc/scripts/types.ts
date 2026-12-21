@@ -1,4 +1,4 @@
-import type { ProjectStatus } from '$lib/btpc/scripts/projects/util';
+import type { ProjectStatus } from '#lib/btpc/scripts/projects/util.ts';
 
 export interface ItemWithCount {
 	item: string;

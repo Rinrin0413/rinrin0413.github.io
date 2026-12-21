@@ -1,8 +1,8 @@
 import type { RequestHandler } from './$types';
-import { fetchArticles, fetchArticleTags } from '$lib/btpc/scripts/fetchers';
-import { SITE_URL, COPYRIGHT, BLOG_NAME, CONTACT_EMAIL_ADDRESS } from '$lib/scripts/variables';
+import { fetchArticles, fetchArticleTags } from '#lib/btpc/scripts/fetchers.ts';
+import { SITE_URL, COPYRIGHT, BLOG_NAME, CONTACT_EMAIL_ADDRESS } from '#lib/scripts/variables.ts';
 import { v5 as uuidv5 } from 'uuid';
-import { idToDate } from '$lib/scripts/utils';
+import { idToDate } from '#lib/scripts/utils.ts';
 
 export const prerender = true;
 

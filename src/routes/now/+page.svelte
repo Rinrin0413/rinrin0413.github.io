@@ -1,11 +1,11 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Title from '$lib/components/Title.svelte';
-	import Hr from '$lib/components/Hr.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Title from '#lib/components/Title.svelte';
+	import Hr from '#lib/components/Hr.svelte';
 
 	import { _, date } from 'svelte-i18n';
 	import type { PageData } from './$types';
-	import { GIST_URL_FOR_NOW_PAGE } from '$lib/scripts/variables';
+	import { GIST_URL_FOR_NOW_PAGE } from '#lib/scripts/variables.ts';
 
 	let { data }: { data: PageData } = $props();
 </script>
@@ -18,8 +18,10 @@
 		{$_('now.desc.0')}<a
 			href="https://nownownow.com/about"
 			target="_blank"
-			rel="noopener noreferrer">/now</a
-		>{$_('now.desc.1')}
+			rel="noopener noreferrer"
+		>
+			/now
+		</a>{$_('now.desc.1')}
 	</p>
 	{#if data.now !== null}
 		<p>
@@ -47,8 +49,10 @@
 				{$_('now.unavailable')}<br /><a
 					href={GIST_URL_FOR_NOW_PAGE}
 					target="_blank"
-					rel="noopener noreferrer">{GIST_URL_FOR_NOW_PAGE}</a
+					rel="noopener noreferrer"
 				>
+					{GIST_URL_FOR_NOW_PAGE}
+				</a>
 			</p>
 		{/if}
 		<Hr />

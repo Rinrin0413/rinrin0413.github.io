@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {
@@ -16,11 +16,11 @@
 </script>
 
 <p>
-	<a href={path} target="_blank" rel="noopener noreferrer" class="no-after-icn"
-		><img src="/images/digital-agency_designsystem-assets/icon/download_fill.svg" alt="" />{$_(
+	<a href={path} target="_blank" rel="noopener noreferrer" class="no-after-icn">
+		<img src="/images/digital-agency_designsystem-assets/icon/download_fill.svg" alt="" />{$_(
 			'creations.musicScore.dlScore'
-		)} (PDF)</a
-	>
+		)} (PDF)
+	</a>
 </p>
 
 {#if isPdfViewerEnabled}

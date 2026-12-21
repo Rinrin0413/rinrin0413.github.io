@@ -10,7 +10,7 @@ thumbnailImg: gold-and-silver-coins_16px_upscaled.webp
 ---
 
 <script>
-	import PixelArtOriginalSize from '$lib/components/creations/artworks/PixelArtOriginalSize.svelte';
+	import PixelArtOriginalSize from '#lib/components/creations/artworks/PixelArtOriginalSize.svelte';
 
 	const FILES = ["gold-coin_16px", "silver-coin_16px"];
 </script>

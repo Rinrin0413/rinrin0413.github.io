@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { CONTACT_EMAIL_ADDRESS } from '$lib/scripts/variables';
+	import { CONTACT_EMAIL_ADDRESS } from '#lib/scripts/variables.ts';
 
 	const SOCIALS: {
 		service: string;
@@ -86,8 +86,10 @@
 				{href}
 				target={isExternal ? '_blank' : undefined}
 				rel={isExternal ? 'noopener noreferrer' : undefined}
-				class="no-after-icn">{name}</a
+				class="no-after-icn"
 			>
+				{name}
+			</a>
 		</li>
 	{/each}
 </ul>

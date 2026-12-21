@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { _, locale } from 'svelte-i18n';
-	import { isDrawerMenuOpened } from '$lib/scripts/stores';
-	import { COPYRIGHT } from '$lib/scripts/variables';
+	import { isDrawerMenuOpened } from '#lib/scripts/stores.ts';
+	import { COPYRIGHT } from '#lib/scripts/variables.ts';
 	import FadeInAnim from './FadeInAnim.svelte';
-	import { BG_IMG_URL } from '$lib/scripts/data/bg-img-url';
+	import { BG_IMG_URL } from '#lib/scripts/data/bg-img-url.ts';
 
 	let wallpaperPath: string | undefined = $state();
 	const hasBgImgUrl = BG_IMG_URL !== null;
@@ -96,8 +96,10 @@
 										href={BG_IMG_URL ?? wallpaperPath}
 										target="_blank"
 										rel="noopener noreferrer"
-										class="no-after-icn">{$_('w.bgWallpaper')}</a
+										class="no-after-icn"
 									>
+										{$_('w.bgWallpaper')}
+									</a>
 								</FadeInAnim>
 							</li>
 						{/if}
@@ -129,8 +131,10 @@
 							if (isLocaleEng) locale.set('ja');
 						}}
 						class="active"
-						disabled={!isLocaleEng}>日本語</button
+						disabled={!isLocaleEng}
 					>
+						日本語
+					</button>
 					|
 					<button
 						onclick={() => {
@@ -140,8 +144,10 @@
 							}
 						}}
 						class="active"
-						disabled={isLocaleEng}>English</button
+						disabled={isLocaleEng}
 					>
+						English
+					</button>
 				</div>
 			</div>
 		</div>

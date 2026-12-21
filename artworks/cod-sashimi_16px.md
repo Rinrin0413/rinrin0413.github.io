@@ -10,7 +10,7 @@ thumbnailImg: cod-sashimi_16px_upscaled.webp
 ---
 
 <script>
-    import PixelArtOriginalSize from '$lib/components/creations/artworks/PixelArtOriginalSize.svelte';
+    import PixelArtOriginalSize from '#lib/components/creations/artworks/PixelArtOriginalSize.svelte';
 </script>
 
 <PixelArtOriginalSize filename="cod-sashimi_16px" subjectName="タラの刺身" />

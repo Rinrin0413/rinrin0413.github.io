@@ -9,9 +9,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 
-	import ToolHead from '$lib/components/tools/ToolHead.svelte';
-	import CopyButton from '$lib/components/CopyButton.svelte';
-	import ToolFooter from '$lib/components/tools/ToolFoot.svelte';
+	import ToolHead from '#lib/components/tools/ToolHead.svelte';
+	import CopyButton from '#lib/components/CopyButton.svelte';
+	import ToolFooter from '#lib/components/tools/ToolFoot.svelte';
 
 	let creature = $state('小〜中型犬');
 	let creatureAge = $state(5.5);
@@ -135,33 +135,43 @@
 <div>
 	<div class="input">
 		<div>
-			<label for="dog-age" class="with-colon"
-				><select bind:value={creature}>
+			<label for="dog-age" class="with-colon">
+				<select bind:value={creature}>
 					{#each ['小〜中型犬', '大型犬', '猫'] as c (c)}
 						<option value={c}>{c}</option>
 					{/each}
-				</select>の年齢</label
-			><input type="number" bind:value={creatureAge} min="0" max="20" step="0.5" id="dog-age" />才
+				</select>の年齢
+			</label><input
+				type="number"
+				bind:value={creatureAge}
+				min="0"
+				max="20"
+				step="0.5"
+				id="dog-age"
+			/>才
 		</div>
 	</div>
 	<div class="result">
 		<ul>
 			<li>
-				<CopyButton text={humanAgeVetsNeJp} /><a href="https://vets.ne.jp/age/pc"
-					>獣医師広報板の表</a
-				>より: <span>{humanAgeVetsNeJp ?? EMPTY}</span>歳
+				<CopyButton text={humanAgeVetsNeJp} /><a href="https://vets.ne.jp/age/pc">
+					獣医師広報板の表
+				</a>より: <span>{humanAgeVetsNeJp ?? EMPTY}</span>歳
 			</li>
 			<li>
 				<CopyButton text={humanAgeMoe} /><a
 					href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/petfood_guide_1808/pdf/full.pdf#page=11"
-					>環境省パンフの目安</a
-				>より: <span>{humanAgeMoe ?? EMPTY}</span>歳
+				>
+					環境省パンフの目安
+				</a>より: <span>{humanAgeMoe ?? EMPTY}</span>歳
 			</li>
 			{#if creature.includes('犬')}
 				<li>
 					<CopyButton text={humanAgeDnaMethylationBased} /><a
-						href="https://cell.com/cell-systems/fulltext/S2405-4712(20)30203-9">DNAメチル化ベース</a
-					>: <span>{humanAgeDnaMethylationBased ?? EMPTY}</span>歳
+						href="https://cell.com/cell-systems/fulltext/S2405-4712(20)30203-9"
+					>
+						DNAメチル化ベース
+					</a>: <span>{humanAgeDnaMethylationBased ?? EMPTY}</span>歳
 				</li>
 			{/if}
 		</ul>

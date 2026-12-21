@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { Toaster } from 'svelte-french-toast';
-	import Header from '$lib/components/header/Header.svelte';
-	import Footer from '$lib/components/Footer.svelte';
+	import Header from '#lib/components/header/Header.svelte';
+	import Footer from '#lib/components/Footer.svelte';
 
 	import NProgress from 'nprogress';
 	import 'nprogress/nprogress.css';
 	import { navigating } from '$app/state';
-	import { browser } from '$app/environment';
-	import { isDrawerMenuOpened } from '$lib/scripts/stores';
+	import { browser } from '$app/env';
+	import { isDrawerMenuOpened } from '#lib/scripts/stores.ts';
 	import {
 		BLOG_NAME,
 		COPYRIGHT,
 		SITE_NAME,
 		CONTACT_EMAIL_ADDRESS,
 		LOGO_180PX_OXIPNG_REL_PATH
-	} from '$lib/scripts/variables';
+	} from '#lib/scripts/variables.ts';
 	interface Props {
 		children?: import('svelte').Snippet;
 	}

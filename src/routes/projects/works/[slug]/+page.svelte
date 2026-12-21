@@ -1,15 +1,15 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Space from '$lib/components/Space.svelte';
-	import ShareButton from '$lib/btpc/components/ShareButton.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Space from '#lib/components/Space.svelte';
+	import ShareButton from '#lib/btpc/components/ShareButton.svelte';
 	import OtherInfo from './OtherInfo.svelte';
-	import ChildPageComponentRenderer from '$lib/btpc/components/ChildPageComponentRenderer.svelte';
-	import BackToIndexButton from '$lib/btpc/components/BackToIndexButton.svelte';
+	import ChildPageComponentRenderer from '#lib/btpc/components/ChildPageComponentRenderer.svelte';
+	import BackToIndexButton from '#lib/btpc/components/BackToIndexButton.svelte';
 
 	import type { PageData } from './$types';
-	import { SITE_URL, PAGE_FULL_TITLE_PART } from '$lib/scripts/variables';
+	import { SITE_URL, PAGE_FULL_TITLE_PART } from '#lib/scripts/variables.ts';
 	import { _ } from 'svelte-i18n';
-	import { getStatusEmoji } from '$lib/btpc/scripts/projects/util';
+	import { getStatusEmoji } from '#lib/btpc/scripts/projects/util.ts';
 
 	interface Props {
 		data: PageData;
@@ -55,10 +55,10 @@
 <div class="content" class:thumbnail-exists={hasThumbnailImg}>
 	<div><h1>{metadata.title}</h1></div>
 	<div>
-		<span class="sub-title"
-			>{$_('projects.status')}: {getStatusEmoji(metadata.status) +
-				$_('projects.statuses.' + metadata.status)}</span
-		>
+		<span class="sub-title">
+			{$_('projects.status')}: {getStatusEmoji(metadata.status) +
+				$_('projects.statuses.' + metadata.status)}
+		</span>
 	</div>
 	<OtherInfo {metadata} />
 	<ChildPageComponentRenderer component={data.component} />

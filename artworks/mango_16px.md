@@ -10,7 +10,7 @@ thumbnailImg: mango_16px_upscaled.webp
 ---
 
 <script>
-    import PixelArtOriginalSize from '$lib/components/creations/artworks/PixelArtOriginalSize.svelte';
+    import PixelArtOriginalSize from '#lib/components/creations/artworks/PixelArtOriginalSize.svelte';
 </script>
 
 <PixelArtOriginalSize filename="mango_16px" subjectName="マンゴー" />

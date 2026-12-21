@@ -1,17 +1,17 @@
 <script lang="ts">
-	import HeadMetadata from '$lib/components/HeadMetadata.svelte';
-	import Space from '$lib/components/Space.svelte';
-	import Title from '$lib/components/Title.svelte';
-	import ShareButton from '$lib/btpc/components/ShareButton.svelte';
-	import TagPicker from '$lib/btpc/components/tag/picker/TagPicker.svelte';
+	import HeadMetadata from '#lib/components/HeadMetadata.svelte';
+	import Space from '#lib/components/Space.svelte';
+	import Title from '#lib/components/Title.svelte';
+	import ShareButton from '#lib/btpc/components/ShareButton.svelte';
+	import TagPicker from '#lib/btpc/components/tag/picker/TagPicker.svelte';
 	import ToolCard from './ToolCard.svelte';
-	import ClearTagsButton from '$lib/btpc/components/tag/ClearTagsButton.svelte';
-	import Notes from '$lib/components/tools/Notes.svelte';
+	import ClearTagsButton from '#lib/btpc/components/tag/ClearTagsButton.svelte';
+	import Notes from '#lib/components/tools/Notes.svelte';
 
 	import type { PageData } from './$types';
-	import { PAGE_FULL_TITLE_PART } from '$lib/scripts/variables';
+	import { PAGE_FULL_TITLE_PART } from '#lib/scripts/variables.ts';
 	import { scale } from 'svelte/transition';
-	import { CARD_ANIM_PARAMS } from '$lib/btpc/scripts/variables';
+	import { CARD_ANIM_PARAMS } from '#lib/btpc/scripts/variables.ts';
 	import { flip } from 'svelte/animate';
 	import { _ } from 'svelte-i18n';
 

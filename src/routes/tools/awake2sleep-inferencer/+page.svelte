@@ -7,12 +7,12 @@
 </script>
 
 <script lang="ts">
-	import ToolHead from '$lib/components/tools/ToolHead.svelte';
-	import CopyButton from '$lib/components/CopyButton.svelte';
+	import ToolHead from '#lib/components/tools/ToolHead.svelte';
+	import CopyButton from '#lib/components/CopyButton.svelte';
 	import { Line } from 'svelte-chartjs';
-	import Hr from '$lib/components/Hr.svelte';
-	import Title2 from '$lib/components/Title2.svelte';
-	import ToolFooter from '$lib/components/tools/ToolFoot.svelte';
+	import Hr from '#lib/components/Hr.svelte';
+	import Title2 from '#lib/components/Title2.svelte';
+	import ToolFooter from '#lib/components/tools/ToolFoot.svelte';
 
 	import type { ChartOptions, ChartData, Point } from 'chart.js';
 	import { Chart, registerables } from 'chart.js';
@@ -250,8 +250,9 @@
 				bind:checked={enableMultiRegr}
 				onchange={updateMultiRegrChart}
 				id="dow-toggle"
-			/><label for="dow-toggle" class:with-colon={enableMultiRegr}>覚醒曜日を指定（重回帰）</label
-			>{#if enableMultiRegr}<select
+			/><label for="dow-toggle" class:with-colon={enableMultiRegr}>
+				覚醒曜日を指定（重回帰）
+			</label>{#if enableMultiRegr}<select
 					bind:value={selectedDayOfWeek}
 					onchange={updateMultiRegrChart}
 					aria-label="覚醒曜日"

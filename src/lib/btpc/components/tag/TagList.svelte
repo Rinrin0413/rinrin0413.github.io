@@ -16,9 +16,9 @@
 			<ul>
 				{#each tags as tag (tag)}
 					<li>
-						<a href="/{page.url.pathname.split('/')[1]}/?t={tag}" class="tag-btn"
-							>{tag.toUpperCase()}</a
-						>
+						<a href="/{page.url.pathname.split('/')[1]}/?t={tag}" class="tag-btn">
+							{tag.toUpperCase()}
+						</a>
 					</li>
 				{/each}
 			</ul>

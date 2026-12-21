@@ -17,7 +17,7 @@ export function add9h(date: Date): Date {
  *
  * - If the selected value is `'all'`, the specified parameter is removed from the URL.
  * - Otherwise, the parameter is set to the selected value.
- * - The page is then navigated to the updated URL without scrolling.
+ * - The page is then navigated to the updated URL without resetting scroll position or focus.
  */
 export function updateParamOnElmValueChange(event: Event, paramName: string) {
 	const params = new URLSearchParams(location.search);
@@ -26,5 +26,5 @@ export function updateParamOnElmValueChange(event: Event, paramName: string) {
 	if (value === 'all') params.delete(paramName);
 	else params.set(paramName, value);
 
-	goto(`${location.pathname}?${params.toString()}`, { noScroll: true });
+	goto(`${location.pathname}?${params.toString()}`, { reset: false });
 }

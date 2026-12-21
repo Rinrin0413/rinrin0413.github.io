@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ProjectMetadata } from '$lib/btpc/scripts/types';
-	import { omitDateByStatus, getStatusEmoji } from '$lib/btpc/scripts/projects/util';
+	import type { ProjectMetadata } from '#lib/btpc/scripts/types.ts';
+	import { omitDateByStatus, getStatusEmoji } from '#lib/btpc/scripts/projects/util.ts';
 	import { _ } from 'svelte-i18n';
 
 	interface Props {
@@ -55,8 +55,8 @@
 	}
 </script>
 
-<a href="/projects/works/{id}" class:force-mobile-view={false}
-	><article>
+<a href="/projects/works/{id}" class:force-mobile-view={false}>
+	<article>
 		<div class="thumbnail">
 			<img
 				src="/images/{hasThumbnailImg
@@ -70,9 +70,10 @@
 		<div class="meta">
 			<h2>
 				{meta.title}
-				<span class="status"
-					>{getStatusEmoji(meta.status)} {$_('projects.statuses.' + meta.status)}</span
-				>
+				<span class="status">
+					{getStatusEmoji(meta.status)}
+					{$_('projects.statuses.' + meta.status)}
+				</span>
 			</h2>
 			<div class="date">{date} に更新</div>
 			{#if meta.desc}<p>{meta.desc}</p>{/if}
@@ -91,8 +92,8 @@
 				</div>
 			{/if}
 		</div>
-	</article></a
->
+	</article>
+</a>
 
 <style lang="scss">
 	@use '$lib/btpc/stylesheets/card';

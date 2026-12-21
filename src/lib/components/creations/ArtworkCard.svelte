@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ArtworkMetadata } from '$lib/btpc/scripts/types';
-	import { add9h } from '$lib/btpc/scripts/utils';
+	import type { ArtworkMetadata } from '#lib/btpc/scripts/types.ts';
+	import { add9h } from '#lib/btpc/scripts/utils.ts';
 	import { date as dateI18n } from 'svelte-i18n';
 
 	interface Props {
@@ -16,8 +16,8 @@
 	});
 </script>
 
-<a href="/creations/works/{meta.id}"
-	><article>
+<a href="/creations/works/{meta.id}">
+	<article>
 		<div class="content">
 			<div class="thumbnail">
 				<img
@@ -45,8 +45,8 @@
 				</ul>
 			</div>
 		</div>
-	</article></a
->
+	</article>
+</a>
 
 <style lang="scss">
 	@use '$lib/stylesheets/creations/artwork_card';

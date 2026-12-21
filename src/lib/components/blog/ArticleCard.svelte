@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { ArticleMetadata, ArticleThumbnailImgFmts } from '$lib/btpc/scripts/types';
-	import { idToDate } from '$lib/scripts/utils';
-	import { add9h } from '$lib/btpc/scripts/utils';
+	import type { ArticleMetadata, ArticleThumbnailImgFmts } from '#lib/btpc/scripts/types.ts';
+	import { idToDate } from '#lib/scripts/utils.ts';
+	import { add9h } from '#lib/btpc/scripts/utils.ts';
 	import { date as dateI18n } from 'svelte-i18n';
 
 	interface Props {
@@ -24,8 +24,8 @@
 	const hasThumbnailImg = $derived(thumbnailImgFmt !== null);
 </script>
 
-<a href="/blog/articles/{slug}" class:force-mobile-view={mini}
-	><article>
+<a href="/blog/articles/{slug}" class:force-mobile-view={mini}>
+	<article>
 		<div class="thumbnail">
 			<img
 				src="/images/{hasThumbnailImg
@@ -53,8 +53,8 @@
 				</ul>
 			{/if}
 		</div>
-	</article></a
->
+	</article>
+</a>
 
 <style lang="scss">
 	@use '$lib/btpc/stylesheets/card';
